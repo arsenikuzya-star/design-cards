@@ -3,146 +3,341 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Карточки стиля · Kuzyainvest</title>
-<meta name="description" content="Один набор токенов сайта, четыре голоса. Выбрать голос — не картинку.">
+<title>10 направлений дизайна · Kuzyainvest</title>
 <style>
-:root{
-  --bg:#0c0b09; --surface:#13110f; --surface-2:#171717; --paper:#e8e5de;
-  --muted:#b3b0a8; --muted-2:#8f8c85; --line:#242424; --line-soft:#1b1b1b; --white:#f4f2ec;
-  --accent:#2589FF; --ease:cubic-bezier(.22,.61,.36,1);
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
-  --mono:'DM Mono',ui-monospace,monospace; --sans:'Manrope',Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
-body{font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
-img{max-width:100%;display:block}
-.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:50;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");mix-blend-mode:screen}
-.container{width:min(1200px,calc(100% - 64px));margin:auto}
-.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-header{padding:44px 0 22px;border-bottom:1px solid var(--line);position:relative;z-index:2}
-h1{font-size:clamp(40px,5.4vw,76px);line-height:.88;letter-spacing:-.08em;margin:0 0 14px;font-weight:600}
-h1 span{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.07em}
-.lead{max-width:640px;color:#c3c0ba;font-size:16px;line-height:1.65;margin:0}
-.mono{font-family:var(--mono)}
-.upper{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-main{padding:44px 0 96px;position:relative;z-index:1}
-.card{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:44px 0;border:1px solid var(--line);background:linear-gradient(140deg,var(--surface) 0%,var(--bg) 100%);border-radius:18px;overflow:hidden;position:relative}
-.card .art{height:520px;position:relative;overflow:hidden}
-.card .art img{width:100%;height:100%;object-fit:cover;filter:contrast(1.02) brightness(.94);display:block}
-.card .body{padding:30px 34px 36px;display:flex;flex-direction:column;gap:14px}
-.card .num{font:700 13px var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
-.card h2{font-size:30px;line-height:1.1;letter-spacing:-.05em;margin:0;font-weight:600}
-.card h2 i{font-family:var(--serif);font-weight:400;font-style:italic}
-.card .voice{color:#c9c6bf;font-size:15.5px;line-height:1.6}
-table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:var(--mono);color:#c9c6bf}
-td,th{padding:7px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
-th{color:var(--muted);font-weight:500;letter-spacing:.02em}
-td.w{color:var(--accent);font-weight:600;white-space:nowrap}
-.mix{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:14px;color:#c9c6bf;line-height:1.6}
-.mix b{color:var(--white);font-weight:600}
-.footnote{margin-top:56px;color:var(--muted);font-size:13.5px;line-height:1.65;max-width:760px;border-top:1px solid var(--line);padding-top:28px}
-.footnote code{font-family:var(--mono);font-size:12.5px;color:#e3dfd4;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
-footer{padding:34px 0 60px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px;color:var(--muted);font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
-@media(max-width:900px){.card{grid-template-columns:1fr}.card .art{height:340px}}
-@media(prefers-reduced-motion:reduce){.grain{opacity:.03}}
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:#0c0b09;color:#f4f2ec;font-family:'Manrope',Arial,sans-serif;overflow-x:hidden}
+body{font-size:15px;line-height:1.6}
+.wrap{width:min(1280px,calc(100% - 48px));margin:auto;padding:36px 0 80px}
+h1{font-size:clamp(34px,4.4vw,60px);line-height:.9;letter-spacing:-.06em;margin:0 0 10px;font-weight:600}
+h1 .it{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic}
+.lead{max-width:660px;color:#c3c0ba;font-size:15px;line-height:1.65;margin:0 0 26px}
+.mono{font-family:'DM Mono',ui-monospace,monospace}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px;position:sticky;top:0;background:#0c0b09;padding:12px 0;z-index:10;border-bottom:1px solid #242424}
+.tabs button{font-family:'DM Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:9px 14px;border:1px solid #242424;background:#13110f;color:#c3c0ba;border-radius:999px;cursor:pointer;transition:all .3s cubic-bezier(.22,.61,.36,1)}
+.tabs button:hover{border-color:#2589FF;color:#fff}
+.tabs button.active{background:#2589FF;border-color:#2589FF;color:#fff}
+.panel{display:none;animation:fade .5s cubic-bezier(.22,.61,.36,1)}
+.panel.active{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:stretch}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.panel h2{font-size:22px;letter-spacing:-.04em;margin:0 0 6px;font-weight:600}
+.panel .sub{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8f8c85;margin:0 0 18px;font-family:'DM Mono',ui-monospace,monospace}
+.card{background:#13110f;border:1px solid #242424;border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;gap:12px;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-5px);border-color:#2c2c2c}
+.card .tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8f8c85;font-family:'DM Mono',ui-monospace,monospace}
+.card h3{font-size:19px;line-height:1.2;letter-spacing:-.03em;margin:0;font-weight:600}
+.card p{color:#c9c6bf;font-size:14px;line-height:1.6;margin:0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-family:'DM Mono',ui-monospace,monospace;color:#c9c6bf}
+td,th{padding:8px 10px;border-bottom:1px solid #1b1b1b;text-align:left;vertical-align:top}
+th{color:#8f8c85;font-weight:500;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.btn{display:inline-block;font-family:'DM Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;border-radius:999px;border:1px solid #2589FF;background:#2589FF;color:#fff;text-decoration:none;cursor:pointer;transition:transform .25s,opacity .25s}
+.btn:hover{transform:scale(1.04);opacity:.9}
+.btn.ghost{background:transparent;color:#2589FF}
+.cell{display:inline-block;min-width:96px;padding:8px 12px;border:1px solid #242424;border-radius:10px;font-size:13px;font-family:'DM Mono',ui-monospace,monospace;color:#c9c6bf;text-align:center}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){.panel.active{grid-template-columns:1fr}.tabs{position:static}}
 </style>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<header class="container">
-  <p class="upper mono" style="margin:0 0 12px">Kuzyainvest · Дизайн-система · 28.12.2026</p>
-  <h1>Карточки стиля.<br><i>Один сайт —</i> четыре голоса.</h1>
-  <p class="lead">Не «пять картинок на выбор». Один набор токенов, снятый с живого <code>styles.css</code>, разложен в четыре веса признаков. Выбирается голос — он потом становится одним правилом для всех обложек, карточек, фигур, hero и тикера. Смешиваются веса, а не стили.</p>
-</header>
-<main class="container">
+<div class="wrap">
+  <header>
+    <p class="mono" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8f8c85;margin:0 0 10px">Kuzyainvest · 10 направлений</p>
+    <h1>Выбери, как выглядит <span class="it">твой сайт.</span></h1>
+    <p class="lead">Одна структура — десять визуальных решений. Цвет, оттенки, шрифты, кнопки, ячейки, таблицы, визуал. Не картинки: настоящий живой кусок сайта. Листай вкладки, сравнивай, скажи номер или «смешай 2 и 7 вот так».</p>
+  </header>
 
-  <section class="card">
-    <div class="art"><img src="card-1-chiaroscuro.png" alt="Карточка 1: кьяроскуро — тёплый боковой луч справа, тяжёлый блок в свете, крошечная фигура слева"></div>
-    <div class="body">
-      <p class="num">01 · Кьяроскуро</p>
-      <h2>Свет — <i>главный.</i></h2>
-      <p class="voice">Драматичный тёплый боковой луч справа на тёмной базе. Один тяжёлый блок — половина в свете. Крошечная фигура слева даёт масштаб. Никакой «радуги», никакого движения. Свет не украшает — он решает, что видно.</p>
-      <table>
-        <tr><th>Признак</th><th>Вес</th><th>Что на карточке</th></tr>
-        <tr><td>Свет</td><td class="w">0.90</td><td>тёплый луч справа (ellipse 520×300, opacity .35), тёплый общий залив .04</td></tr>
-        <tr><td>Цвет</td><td>0.20</td><td>база #0a0d13, акцент #e8d6a8 — один тёплый, не синий</td></tr>
-        <tr><td>Масштаб</td><td>0.50</td><td>блок 300×230 + фигура 260px — монументальность через размер, не через драму</td></tr>
-        <tr><td>Фактура</td><td>0.40</td><td>нет зерна-фильтра; «краска» — сам световой эллипс</td></tr>
-        <tr><td>Деталь</td><td>0.30</td><td>фигура — скрытая деталь, не шутка и не декор</td></tr>
-        <tr><td>Движение</td><td>0.10</td><td>нет частиц, нет анимации — статика (reduced-motion по умолчанию)</td></tr>
-      </table>
-      <div class="mix"><b>Как смешивать:</b> «свет 0.9 + фактура 0.7» = свет 0.55, фактура 0.675, цвет 0.25, масштаб 0.4, деталь 0.35, движение 0.075. Не «третий стиль» — «свет+фактура в одном весе».</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <div class="art"><img src="card-2-monument.png" alt="Карточка 2: монумент — огромный тёмный блок на две трети справа, человек внизу слева, мягкий синий ободок, сетка-пол"></div>
-    <div class="body">
-      <p class="num">02 · Монумент</p>
-      <h2>Масштаб — <i>главный.</i></h2>
-      <p class="voice">Большое и тяжёлое, человек маленький. Свет спокойный, не драма — мягкий синий ободок, не луч. Сетка-пол даёт «зал», а не «картину». Это про размер и дистанцию, не про свет.</p>
-      <table>
-        <tr><th>Признак</th><th>Вес</th><th>Что на карточке</th></tr>
-        <tr><td>Масштаб</td><td class="w">0.95</td><td>блок 560×560 на 2/3 справа; фигура 240px внизу слева — человек перед большим</td></tr>
-        <tr><td>Свет</td><td>0.30</td><td>синий ободок 120×120 opacity .18, не тёплый луч</td></tr>
-        <tr><td>Цвет</td><td>0.30</td><td>база #0c0b09, акцент #2589FF (сайтовый синий, не золото)</td></tr>
-        <tr><td>Фактура</td><td>0.30</td><td>нет зерна; сетка-пол 640×3 — ритм, не фактура</td></tr>
-        <tr><td>Деталь</td><td>0.20</td><td>нет скрытой детали — масштаб сам деталь</td></tr>
-        <tr><td>Движение</td><td>0.10</td><td>статика</td></tr>
-      </table>
-      <div class="mix"><b>Как смешивать:</b> «монумент + система» = масштаб 0.575, движение 0.2, цвет 0.25 — большое остаётся большим, но живёт по правилам сайта (reveal, сетка, акцент только на интерактиве).</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <div class="art"><img src="card-3-factura.png" alt="Карточка 3: фактура — зерно как краска, тёплый шов через тёмное поле, нет предмета и фигуры"></div>
-    <div class="body">
-      <p class="num">03 · Фактура</p>
-      <h2>Поверхность — <i>главный.</i></h2>
-      <p class="voice">Не объект, а материал. Зерно — «краска» (18 точек, opacity .10, не feTurbulence-оверлей). Тёплый шов через тёмное поле — линия, не предмет. Нет ни предмета, ни фигуры: фактура сама предмет. Свет тихий.</p>
-      <table>
-        <tr><th>Признак</th><th>Вес</th><th>Что на карточке</th></tr>
-        <tr><td>Фактура</td><td class="w">0.95</td><td>18 точек-зёрен как краска, шов-ли path stroke 2.5 opacity .5 — поверхность, не фильтр</td></tr>
-        <tr><td>Деталь</td><td>0.40</td><td>шов — скрытая деталь, держит поле, не шутка</td></tr>
-        <tr><td>Свет</td><td>0.20</td><td>эллипс 300×140 opacity .12 — тихий, не драма</td></tr>
-        <tr><td>Цвет</td><td>0.30</td><td>база #0b0d12, акцент #c9a85c (тёплое золото, не синий)</td></tr>
-        <tr><td>Масштаб</td><td>0.30</td><td>нет блока-гиганта; поле само масштаб</td></tr>
-        <tr><td>Движение</td><td>0.05</td><td>полная статика</td></tr>
-      </table>
-      <div class="mix"><b>Как смешивать:</b> «фактура + кьяроскуро» = фактура 0.675, свет 0.55 — поверхность получает свет, не наоборот. Не «стиль 3», а «вес 1+3».</div>
-    </div>
-  </section>
-
-  <section class="card">
-    <div class="art"><img src="card-4-sistema.png" alt="Карточка 4: система — 12 колонок, шкала 44/31/21, accent-точка как eyebrow, reveal-карточка, строка токенов"></div>
-    <div class="body">
-      <p class="num">04 · Система</p>
-      <h2>Не стиль — <i>правило.</i></h2>
-      <p class="voice">Те же токены, что на живом сайте: 12 колонок (step 118, opacity .18/.08), шрифтовые шкалы 44/31/21, accent-точка как eyebrow, reveal-карточка (подъём при скролле), зерно 5%, внизу строка токенов. Это не «настроение» — это сам сайт, показанный как карточка. Страховка: если ни один голос не подходит, система уже цельная, и «личная симпатия» добавляется весом поверх неё.</p>
-      <table>
-        <tr><th>Признак</th><th>Вес</th><th>Что на карточке</th></tr>
-        <tr><td>Движение</td><td class="w">0.30</td><td>reveal-карточка (подъём), не частицы — движение только как поведение сайта</td></tr>
-        <tr><td>Свет</td><td>0.10</td><td>нет луча; акцент-точка 7px — единственный «свет»</td></tr>
-        <tr><td>Цвет</td><td>0.20</td><td>ровно сайтовые токены #0c0b09 / #2589FF / #b3b0a8</td></tr>
-        <tr><td>Масштаб</td><td>0.20</td><td>12 колонок — сетка, не монумент</td></tr>
-        <tr><td>Фактура</td><td>0.05</td><td>нет зерна-фильтра на карточке (grain — на body, 5%, как на сайте)</td></tr>
-        <tr><td>Деталь</td><td>0.10</td><td>строка токенов внизу — не декор, а спецификация</td></tr>
-      </table>
-      <div class="mix"><b>Как смешивать:</b> «система + любой голос» = голос даёт вес признака, система даёт токены/сетку/reveal/reduced-motion. Так «личная симпатия» не создаёт второй стиль — она настраивает вес внутри одного.</div>
-    </div>
-  </section>
-
-  <div class="footnote">
-    <p style="margin:0 0 10px"><b style="color:var(--accent)">Один источник.</b> Все четыре карточки собраны из одного словаря <code>TOKENS</code> (<code>make_cards.py</code>, строки 6–18) — те же <code>--bg</code>, <code>--accent</code>, <code>--serif/mono/sans</code>, <code>--ease</code>, <code>reveal</code>, <code>reduced-motion</code>, <code>grain 5%</code>, что в живом <code>styles.css</code>. Поэтому смешиваются веса, а не стили: «1+3» не даёт третий стиль — даёт «свет+фактура в одном весе».</p>
-    <p style="margin:0 0 10px"><b style="color:var(--accent)">Как выбираем.</b> Номер 1–4 — валидный выбор. «Смешай 1 и 3 поровну» — тоже валидный выбор (соберу одну карточку «1+3», не пять). После «моё» это становится одним правилом для <code>assets/img/cover-*.svg</code>, <code>cover-*-card.svg</code>, <code>fig-*.svg</code>, hero-3d (свет/цвет), ticker (акцент), фильтрам (reveal). Сайт не трогается до выбора — правило проекта.</p>
-    <p style="margin:0">Рендер: Playwright, 4× ok, без ошибок консоли. PNG + SVG-исходники лежат рядом с этой страницей. Строка токенов внизу каждой карточки — спецификация, не подпись.</p>
+  <div class="tabs" role="tablist">
+    <button data-p="p1" class="active">01 Кьяроскуро</button>
+    <button data-p="p2">02 Монумент</button>
+    <button data-p="p3">03 Фактура</button>
+    <button data-p="p4">04 Система</button>
+    <button data-p="p5">05 Подушка</button>
+    <button data-p="p6">06 Брутализм</button>
+    <button data-p="p7">07 Минимализм</button>
+    <button data-p="p8">08 Неон</button>
+    <button data-p="p9">09 Бумага</button>
+    <button data-p="p10">10 Ретро</button>
   </div>
 
-</main>
-<footer class="container">
-  <span>Kuzyainvest · дизайн-карточки · концепт</span>
-  <span>4 голоса · 1 правило · 0 картинок-стилей</span>
-</footer>
+  <!-- 01 Кьяроскуро -->
+  <section id="p1" class="panel active">
+    <div>
+      <h2>01 · Кьяроскуро</h2>
+      <p class="sub">Свет 0.9 · драма · тёплый луч</p>
+      <div class="card">
+        <p class="tag">Кнопка</p>
+        <a class="btn">Открыть статью</a>
+      </div>
+      <div class="card">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell">12.4%</span><span class="cell">+3.1%</span></div>
+      </div>
+      <div class="card">
+        <p class="tag">Таблица</p>
+        <table><tr><th>Статья</th><th>Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr><tr><td>Ипотека</td><td>до 30 лет</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center">
+        <p class="tag">Визуал</p>
+        <h3>Тёплый луч на тёмной подушке.</h3>
+        <p>Один источник света справа. Предмет читается силуэтом, не текстурой. Никакого шума — только свет и тень.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Монумент -->
+  <section id="p2" class="panel">
+    <div>
+      <h2>02 · Монумент</h2>
+      <p class="sub">Масштаб 0.95 · огромный блок · сетка</p>
+      <div class="card">
+        <p class="tag">Кнопка</p>
+        <a class="btn ghost">Открыть статью</a>
+      </div>
+      <div class="card">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell" style="border-color:#2589FF;color:#2589FF">12.4%</span><span class="cell">+3.1%</span></div>
+      </div>
+      <div class="card">
+        <p class="tag">Таблица</p>
+        <table style="border-top:2px solid #2589FF"><tr><th>Статья</th><th>Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr><tr><td>Ипотека</td><td>до 30 лет</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center">
+        <p class="tag">Визуал</p>
+        <h3>Человек перед большим блоком.</h3>
+        <p>Блок 560×560 — не украшение, а масса. Сетка-пол под ним. Синий ободок — единственный акцент.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Фактура -->
+  <section id="p3" class="panel">
+    <div>
+      <h2>03 · Фактура</h2>
+      <p class="sub">Поверхность 0.95 · зерно · шов</p>
+      <div class="card">
+        <p class="tag">Кнопка</p>
+        <a class="btn" style="background:#c9a85c;border-color:#c9a85c">Открыть статью</a>
+      </div>
+      <div class="card">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell" style="background:#171717">12.4%</span><span class="cell">+3.1%</span></div>
+      </div>
+      <div class="card">
+        <p class="tag">Таблица</p>
+        <table style="border-collapse:separate;border-spacing:0 6px"><tr><th>Статья</th><th>Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr><tr><td>Ипотека</td><td>до 30 лет</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center">
+        <p class="tag">Визуал</p>
+        <h3>Старая ткань, а не плакат.</h3>
+        <p>Шесть точек-зёрен, тонкий шов на сгибе. Никакого предмета — только поверхность, на которую падает свет.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Система -->
+  <section id="p4" class="panel">
+    <div>
+      <h2>04 · Система</h2>
+      <p class="sub">Правило · 12 колонок · шкала</p>
+      <div class="card">
+        <p class="tag">Кнопка</p>
+        <a class="btn" style="background:#0c0b09;color:#2589FF;border-color:#2589FF">Открыть статью</a>
+      </div>
+      <div class="card">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell" style="border-radius:4px">12.4%</span><span class="cell" style="border-radius:4px">+3.1%</span></div>
+      </div>
+      <div class="card">
+        <p class="tag">Таблица</p>
+        <table style="font-size:12px"><tr><th>Статья</th><th>Срок</th><th>Вес</th></tr><tr><td>Подушка</td><td>3–6 мес</td><td>0.60</td></tr><tr><td>Ипотека</td><td>до 30 лет</td><td>0.40</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center">
+        <p class="tag">Визуал</p>
+        <h3>Не стиль — правило.</h3>
+        <p>12 колонок, шкала 44/31/21, строка токенов «mono label». Ровно то, что уже живёт в styles.css.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Подушка -->
+  <section id="p5" class="panel">
+    <div>
+      <h2>05 · Подушка</h2>
+      <p class="sub">Свет 0.6 + фактура 0.5 · одна модель</p>
+      <div class="card">
+        <p class="tag">Кнопка</p>
+        <a class="btn" style="background:#e8d6a8;color:#0c0b09;border-color:#e8d6a8">Открыть статью</a>
+      </div>
+      <div class="card">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell" style="background:#13110f;color:#e8d6a8">3–6</span><span class="cell">мес</span></div>
+      </div>
+      <div class="card">
+        <p class="tag">Таблица</p>
+        <table><tr><th>Ось</th><th>Вес</th></tr><tr><td>Свет</td><td>0.60</td></tr><tr><td>Фактура</td><td>0.50</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center">
+        <p class="tag">Визуал</p>
+        <h3>Одна модель — не пять стилей.</h3>
+        <p>Подушка с «3–6» — скрытая деталь-метафора, не подпись. Тёплый луч, шов, крошечная фигура. Всё из одного набора весов.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Брутализм -->
+  <section id="p6" class="panel">
+    <div>
+      <h2>06 · Брутализм</h2>
+      <p class="sub">Жёсткий · чёрный · без скруглений</p>
+      <div class="card" style="border-radius:0;border:2px solid #f4f2ec">
+        <p class="tag" style="color:#f4f2ec">Кнопка</p>
+        <a class="btn" style="background:#0c0b09;color:#f4f2ec;border-color:#f4f2ec;border-radius:0">Открыть статью</a>
+      </div>
+      <div class="card" style="border-radius:0;border:2px solid #f4f2ec">
+        <p class="tag" style="color:#f4f2ec">Ячейка</p>
+        <div class="row"><span class="cell" style="border:2px solid #f4f2ec;border-radius:0;color:#f4f2ec">12.4%</span><span class="cell" style="border:2px solid #f4f2ec;border-radius:0;color:#f4f2ec">+3.1%</span></div>
+      </div>
+      <div class="card" style="border-radius:0;border:2px solid #f4f2ec">
+        <p class="tag" style="color:#f4f2ec">Таблица</p>
+        <table style="border:2px solid #f4f2ec"><tr><th style="color:#f4f2ec">Статья</th><th style="color:#f4f2ec">Срок</th></tr><tr><td style="color:#f4f2ec">Подушка</td><td style="color:#f4f2ec">3–6 мес</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center;border-radius:0;border:2px solid #f4f2ec">
+        <p class="tag" style="color:#f4f2ec">Визуал</p>
+        <h3 style="color:#f4f2ec">Чёрный, белый, без пощады.</h3>
+        <p style="color:#c9c6bf">Никаких скруглений, никаких теней. Только граница 2px и контраст. Читается как плакат, а не как приложение.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Минимализм -->
+  <section id="p7" class="panel">
+    <div>
+      <h2>07 · Минимализм</h2>
+      <p class="sub">Воздух · 64px шаг · почти пусто</p>
+      <div class="card" style="border:1px solid #1b1b1b;background:transparent">
+        <p class="tag" style="color:#8f8c85">Кнопка</p>
+        <a class="btn ghost" style="border-color:#1b1b1b;color:#c3c0ba">Открыть статью</a>
+      </div>
+      <div class="card" style="border:1px solid #1b1b1b;background:transparent">
+        <p class="tag" style="color:#8f8c85">Ячейка</p>
+        <div class="row"><span class="cell" style="border-color:#1b1b1b;color:#c3c0ba">12.4%</span><span class="cell" style="border-color:#1b1b1b;color:#c3c0ba">+3.1%</span></div>
+      </div>
+      <div class="card" style="border:1px solid #1b1b1b;background:transparent">
+        <p class="tag" style="color:#8f8c85">Таблица</p>
+        <table style="color:#c3c0ba"><tr><th>Статья</th><th>Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center;border:1px solid #1b1b1b;background:transparent">
+        <p class="tag" style="color:#8f8c85">Визуал</p>
+        <h3 style="color:#c3c0ba">Пустота — элемент, а не отсутствие.</h3>
+        <p style="color:#8f8c85">Шаг 64px, граница 1px, акцент приглушён до серого. Самое громкое — то, чего нет.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 Неон -->
+  <section id="p8" class="panel">
+    <div>
+      <h2>08 · Неон</h2>
+      <p class="sub">Свечение · #2589FF · тёмный зал</p>
+      <div class="card" style="box-shadow:0 0 24px rgba(37,137,255,.18)">
+        <p class="tag">Кнопка</p>
+        <a class="btn" style="box-shadow:0 0 18px rgba(37,137,255,.5)">Открыть статью</a>
+      </div>
+      <div class="card" style="box-shadow:0 0 24px rgba(37,137,255,.18)">
+        <p class="tag">Ячейка</p>
+        <div class="row"><span class="cell" style="box-shadow:0 0 10px rgba(37,137,255,.4)">12.4%</span><span class="cell">+3.1%</span></div>
+      </div>
+      <div class="card" style="box-shadow:0 0 24px rgba(37,137,255,.18)">
+        <p class="tag">Таблица</p>
+        <table style="border-color:#2589FF"><tr><th style="color:#2589FF">Статья</th><th style="color:#2589FF">Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 0 24px rgba(37,137,255,.18)">
+        <p class="tag">Визуал</p>
+        <h3 style="color:#2589FF">Светится, а не нарисован.</h3>
+        <p>Один синий — и он светится. Никаких вторых акцентов. Тёмный зал, одна вывеска.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 Бумага -->
+  <section id="p9" class="panel">
+    <div>
+      <h2>09 · Бумага</h2>
+      <p class="sub">Крем · сепия · чернила</p>
+      <div class="card" style="background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">
+        <p class="tag" style="color:#8f8c85">Кнопка</p>
+        <a class="btn" style="background:#0c0b09;color:#e8e5de;border-color:#0c0b09">Открыть статью</a>
+      </div>
+      <div class="card" style="background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">
+        <p class="tag" style="color:#8f8c85">Ячейка</p>
+        <div class="row"><span class="cell" style="background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">12.4%</span><span class="cell" style="background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">+3.1%</span></div>
+      </div>
+      <div class="card" style="background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">
+        <p class="tag" style="color:#8f8c85">Таблица</p>
+        <table style="color:#0c0b09;border-color:#c3c0ba"><tr><th style="color:#8f8c85">Статья</th><th style="color:#8f8c85">Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center;background:#e8e5de;color:#0c0b09;border-color:#c3c0ba">
+        <p class="tag" style="color:#8f8c85">Визуал</p>
+        <h3 style="color:#0c0b09">Кремовая бумага, чернила, а не экран.</h3>
+        <p style="color:#5a5750">Сепия вместо угольного. Тёплый крем, тёмный текст. Никакого синего — только бумага и чернила.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 Ретро -->
+  <section id="p10" class="panel">
+    <div>
+      <h2>10 · Ретро</h2>
+      <p class="sub">Моно · 1984 · зелёный фосфор</p>
+      <div class="card" style="border-color:#2d4a2d">
+        <p class="tag" style="color:#7fb87f">Кнопка</p>
+        <a class="btn" style="background:#1a2a1a;color:#7fb87f;border-color:#2d4a2d">Открыть статью</a>
+      </div>
+      <div class="card" style="border-color:#2d4a2d">
+        <p class="tag" style="color:#7fb87f">Ячейка</p>
+        <div class="row"><span class="cell" style="border-color:#2d4a2d;color:#7fb87f">12.4%</span><span class="cell" style="border-color:#2d4a2d;color:#7fb87f">+3.1%</span></div>
+      </div>
+      <div class="card" style="border-color:#2d4a2d">
+        <p class="tag" style="color:#7fb87f">Таблица</p>
+        <table style="border-color:#2d4a2d;color:#7fb87f"><tr><th style="color:#7fb87f">Статья</th><th style="color:#7fb87f">Срок</th></tr><tr><td>Подушка</td><td>3–6 мес</td></tr></table>
+      </div>
+    </div>
+    <div>
+      <div class="card" style="min-height:340px;display:flex;flex-direction:column;justify-content:center;border-color:#2d4a2d">
+        <p class="tag" style="color:#7fb87f">Визуал</p>
+        <h3 style="color:#7fb87f">Зелёный фосфор на чёрном.</h3>
+        <p style="color:#c9c6bf">Моноширинный везде. Угольный фон, зелёный текст, граница 1px. Как терминал, в котором можно жить.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<script>
+const tabs=document.querySelectorAll('.tabs button');
+const panels=document.querySelectorAll('.panel');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');
+  panels.forEach(p=>p.classList.remove('active'));
+  const el=document.getElementById(t.dataset.p);
+  if(el) el.classList.add('active');
+}));
+</script>
 </body>
 </html>
