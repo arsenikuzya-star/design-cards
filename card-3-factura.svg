@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Карточка стиля: 3 · Фактура">
+<style>.serif{font-family:Georgia,'Times New Roman',serif;font-style:italic}.mono{font-family:ui-monospace,'Courier New',monospace}</style>
+<rect width="1600" height="900" fill="#0b0d12"/>
+<rect x="0" y="560" width="1600" height="340" fill="#14161c"/>
+<g opacity="0.10">
+<circle cx="120" cy="300" r="2.4" fill="#c9a85c"/>
+<circle cx="270" cy="390" r="2.4" fill="#c9a85c"/>
+<circle cx="420" cy="480" r="2.4" fill="#c9a85c"/>
+<circle cx="570" cy="570" r="2.4" fill="#c9a85c"/>
+<circle cx="720" cy="660" r="2.4" fill="#c9a85c"/>
+<circle cx="870" cy="750" r="2.4" fill="#c9a85c"/>
+<circle cx="1020" cy="840" r="2.4" fill="#c9a85c"/>
+<circle cx="1170" cy="300" r="2.4" fill="#c9a85c"/>
+<circle cx="1320" cy="390" r="2.4" fill="#c9a85c"/>
+<circle cx="1470" cy="480" r="2.4" fill="#c9a85c"/>
+<circle cx="1620" cy="570" r="2.4" fill="#c9a85c"/>
+<circle cx="1770" cy="660" r="2.4" fill="#c9a85c"/>
+<circle cx="1920" cy="750" r="2.4" fill="#c9a85c"/>
+<circle cx="2070" cy="840" r="2.4" fill="#c9a85c"/>
+<circle cx="2220" cy="300" r="2.4" fill="#c9a85c"/>
+<circle cx="2370" cy="390" r="2.4" fill="#c9a85c"/>
+<circle cx="2520" cy="480" r="2.4" fill="#c9a85c"/>
+<circle cx="2670" cy="570" r="2.4" fill="#c9a85c"/>
+</g>
+<path d="M220 640 Q420 560 640 620 T1060 590" fill="none" stroke="#c9a85c" stroke-width="2.5" opacity="0.5"/>
+<ellipse cx="1380" cy="240" rx="300" ry="140" fill="#c9a85c" opacity="0.12"/>
+<text x="92" y="76" class="serif" font-size="46" letter-spacing="-1.5" fill="#f4f2ec">3 · Фактура</text>
+<text x="92" y="118" class="mono" font-size="15" letter-spacing="1.5" fill="#a9a396">Поверхность — главный. Старая живопись/масло как материал, а не фильтр</text>
+<g font-size="13" fill="#7a7568" class="mono">
+<text x="1508" y="844" text-anchor="end">#0c0b09 · #2589FF · Instrument Serif</text>
+<text x="1508" y="868" text-anchor="end">ease cubic-bezier(.22,.61,.36,1) · reveal · reduced-motion: static</text>
+</g>
+</svg>

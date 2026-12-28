@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Карточка стиля: 2 · Монумент">
+<style>.serif{font-family:Georgia,'Times New Roman',serif;font-style:italic}.mono{font-family:ui-monospace,'Courier New',monospace}</style>
+<rect width="1600" height="900" fill="#0c0b09"/>
+<rect x="0" y="560" width="1600" height="340" fill="#13110f"/>
+<rect x="980" y="180" width="560" height="560" fill="#13110f"/>
+<rect x="1008" y="208" width="120" height="120" fill="#2589FF" opacity="0.18" rx="20"/>
+<g fill="#0c0b09" opacity="0.9"><ellipse cx="240" cy="822" rx="32" ry="60"/><circle cx="240" cy="734" r="25"/></g>
+<rect x="120" y="700" width="640" height="3" fill="#242424"/>
+<text x="92" y="76" class="serif" font-size="46" letter-spacing="-1.5" fill="#f4f2ec">2 · Монумент</text>
+<text x="92" y="118" class="mono" font-size="15" letter-spacing="1.5" fill="#b3b0a8">Масштаб — главный. Большое и тяжёлое, человек маленький; свет спокойны</text>
+<g font-size="13" fill="#8f8c85" class="mono">
+<text x="1508" y="844" text-anchor="end">#0c0b09 · #2589FF · Instrument Serif</text>
+<text x="1508" y="868" text-anchor="end">ease cubic-bezier(.22,.61,.36,1) · reveal · reduced-motion: static</text>
+</g>
+</svg>
