@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 обложек одной статьи · сравнение</title>
+<style>
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:#0c0b09;color:#f4f2ec;font-family:'Manrope',Arial,sans-serif}
+.wrap{width:min(1280px,calc(100% - 48px));margin:auto;padding:36px 0 80px}
+h1{font-size:clamp(32px,4.2vw,56px);line-height:.9;letter-spacing:-.06em;margin:0 0 8px;font-weight:600}
+h1 .it{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic}
+.lead{max-width:660px;color:#c3c0ba;font-size:15px;line-height:1.65;margin:0 0 28px}
+.mono{font-family:'DM Mono',ui-monospace,monospace}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.item{background:#13110f;border:1px solid #242424;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.item img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.item .cap{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.item .cap .n{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8f8c85;font-family:'DM Mono',ui-monospace,monospace}
+.item .cap .t{font-size:14px;color:#c9c6bf;text-align:right}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="mono" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8f8c85;margin:0 0 10px">Kuzyainvest · одна статья, 10 обложек</p>
+    <h1>Одна статья — <span class="it">десять взглядов.</span></h1>
+    <p class="lead">Та же статья «Подушка: сколько держать», та же композиция (луч, подушка «3–6», фигура, подпись). Меняется только визуальное направление: цвет, оттенок, свет, линия. Сравнивай — потом скажи номер или «смешай 2 и 7».</p>
+  </header>
+  <div class="grid">
+    <div class="item"><img src="cover-01-chiaroscuro.png" alt="01 Кьяроскуро"><div class="cap"><span class="n">01 · Кьяроскуро</span><span class="t">тёплый луч</span></div></div>
+    <div class="item"><img src="cover-02-monument.png" alt="02 Монумент"><div class="cap"><span class="n">02 · Монумент</span><span class="t">синий ободок</span></div></div>
+    <div class="item"><img src="cover-03-factura.png" alt="03 Фактура"><div class="cap"><span class="n">03 · Фактура</span><span class="t">золото, шов</span></div></div>
+    <div class="item"><img src="cover-04-sistema.png" alt="04 Система"><div class="cap"><span class="n">04 · Система</span><span class="t">правило, 12 колонок</span></div></div>
+    <div class="item"><img src="cover-05-podushka.png" alt="05 Подушка"><div class="cap"><span class="n">05 · Подушка</span><span class="t">одна модель</span></div></div>
+    <div class="item"><img src="cover-06-brutalism.png" alt="06 Брутализм"><div class="cap"><span class="n">06 · Брутализм</span><span class="t">чёрный/белый, 2px</span></div></div>
+    <div class="item"><img src="cover-07-minimal.png" alt="07 Минимализм"><div class="cap"><span class="n">07 · Минимализм</span><span class="t">воздух 64px</span></div></div>
+    <div class="item"><img src="cover-08-neon.png" alt="08 Неон"><div class="cap"><span class="n">08 · Неон</span><span class="t">#2589FF светится</span></div></div>
+    <div class="item"><img src="cover-09-bumaga.png" alt="09 Бумага"><div class="cap"><span class="n">09 · Бумага</span><span class="t">крем, сепия</span></div></div>
+    <div class="item"><img src="cover-10-retro.png" alt="10 Ретро"><div class="cap"><span class="n">10 · Ретро</span><span class="t">зелёный фосфор</span></div></div>
+  </div>
+</div>
+</body>
+</html>
