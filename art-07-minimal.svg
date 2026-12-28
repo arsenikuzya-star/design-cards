@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="ctitle cdesc">
+  <title id="ctitle">Финансовая подушка: сколько денег держать — art-07-minimal</title>
+  <desc id="cdesc">Обложка статьи в направлении art-07-minimal. Базовый ориентир — 3–6 месяцев обязательных расходов.</desc>
+  <rect width="1600" height="900" fill="#0c0b09"/>
+  <ellipse cx="1180" cy="650" rx="500" ry="340" fill="rgba(195,192,186,.08)" opacity="0.5"/>
+  <rect x="90" y="64" width="456" height="48" rx="24" fill="#c3c0ba"/>
+  <text x="318" y="96" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="21" font-weight="800" fill="#0c0b09" letter-spacing="1.4">ЛИЧНЫЕ ФИНАНСЫ · РАЗДЕЛ</text>
+  <text x="1504" y="98" text-anchor="end" font-family="DM Mono,ui-monospace,monospace" font-size="20" fill="#8f8c85">kuzyainvest.ru</text>
+  <text x="90" y="300" font-family="Instrument Serif,Georgia,serif" font-size="154" font-style="italic" letter-spacing="-4" fill="#c3c0ba">Подушка</text>
+  <text x="90" y="438" font-family="Instrument Serif,Georgia,serif" font-size="106" font-style="italic" letter-spacing="-3" fill="#c3c0ba">безопасности</text>
+  <text x="96" y="530" font-family="Manrope,Arial,sans-serif" font-size="30" font-weight="500" fill="#8f8c85">Сколько месяцев расходов держать в запасе,</text>
+  <text x="96" y="574" font-family="Manrope,Arial,sans-serif" font-size="30" font-weight="500" fill="#8f8c85">как посчитать сумму и собрать её без рывков.</text>
+  <rect x="96" y="672" width="664" height="144" rx="18" fill="#c3c0ba"/>
+  <text x="124" y="712" font-family="Manrope,Arial,sans-serif" font-size="21" font-weight="800" fill="#0c0b09" letter-spacing="1.4">ПРИМЕР</text>
+  <text x="124" y="752" font-family="Manrope,Arial,sans-serif" font-size="27" font-weight="600" fill="#0c0b09">90 000 ₽ обязательных расходов в месяц →</text>
+  <text x="124" y="794" font-family="Manrope,Arial,sans-serif" font-size="31" font-weight="800" fill="#0c0b09">270 000–540 000 ₽ на 3–6 месяцев</text>
+  <text x="1504" y="158" text-anchor="end" font-family="DM Mono,ui-monospace,monospace" font-size="22" font-weight="800" letter-spacing="1.5" fill="#c3c0ba">БАЗОВЫЙ ОРИЕНТИР</text>
+  <text x="1504" y="318" text-anchor="end" font-family="DM Mono,ui-monospace,monospace" font-size="150" font-weight="800" letter-spacing="-5" fill="#c3c0ba">3–6<tspan font-size="48" font-weight="600" letter-spacing="0" fill="#8f8c85"> месяцев</tspan></text>
+  <text x="1504" y="378" text-anchor="end" font-family="DM Mono,ui-monospace,monospace" font-size="28" font-weight="500" fill="#8f8c85">обязательных расходов, а не зарплат</text>
+  <text x="820" y="566" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing=".4" fill="#c3c0ba">УРОВЕНЬ ЗАПАСА, МЕСЯЦЕВ</text>
+  <rect x="820" y="588" width="684" height="32" rx="16" fill="#1b1b1b" stroke="#1b1b1b"/>
+  <rect x="820" y="588" width="342" height="32" rx="16" fill="#c3c0ba"/>
+  <line x1="991" y1="580" x2="991" y2="628" stroke="#0c0b09" stroke-width="2" opacity=".55"/>
+  <line x1="1162" y1="576" x2="1162" y2="632" stroke="#c3c0ba" stroke-width="2" opacity=".7"/>
+  <circle cx="991" cy="604" r="5.5" fill="#0c0b09" stroke="#c3c0ba" stroke-width="2"/>
+  <circle cx="1162" cy="604" r="8" fill="#c3c0ba" stroke="#0c0b09" stroke-width="3"/>
+  <text x="820" y="664" font-family="DM Mono,ui-monospace,monospace" font-size="22" font-weight="400" fill="#8f8c85">0</text>
+  <text x="991" y="664" text-anchor="middle" font-family="DM Mono,ui-monospace,monospace" font-size="22" font-weight="400" fill="#8f8c85">3 месяца</text>
+  <text x="1162" y="664" text-anchor="middle" font-family="DM Mono,ui-monospace,monospace" font-size="22" font-weight="400" fill="#8f8c85">6 месяцев</text>
+  <text x="1504" y="664" text-anchor="end" font-family="DM Mono,ui-monospace,monospace" font-size="22" font-weight="400" fill="#8f8c85">12 месяцев</text>
+  <text x="820" y="710" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="500" fill="#8f8c85">меньше 3 месяцев — запас ниже нормы</text>
+  <text x="820" y="750" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="500" fill="#8f8c85">6–12 месяцев — при нестабильном доходе</text>
+</svg>
