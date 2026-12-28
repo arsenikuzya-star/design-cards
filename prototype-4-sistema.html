@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прототип 4 · Система</title>
+<style>
+:root{
+  --bg:#0c0b09; --surface:#13110f; --surface-2:#171717; --paper:#e8e5de;
+  --muted:#b3b0a8; --muted-2:#8f8c85; --line:#242424; --line-soft:#1b1b1b; --white:#f4f2ec;
+  --accent:#2589FF; --ease:cubic-bezier(.22,.61,.36,1);
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --mono:'DM Mono',ui-monospace,monospace; --sans:'Manrope',Arial,sans-serif;
+}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
+body{font-size:16px;line-height:1.6}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:50;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");mix-blend-mode:screen}
+.wrap{width:min(1200px,calc(100% - 64px));margin:auto;padding:44px 0 96px;position:relative;z-index:1}
+h1{font-size:clamp(40px,5.4vw,76px);line-height:.88;letter-spacing:-.08em;margin:0 0 14px;font-weight:600}
+h1 span{font-family:var(--serif);font-weight:400;font-style:italic}
+.lead{max-width:640px;color:#c3c0ba;font-size:16px;line-height:1.65;margin:0}
+.mono{font-family:var(--mono)} .upper{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin:44px 0;border:1px solid var(--line);background:linear-gradient(140deg,var(--surface) 0%,var(--bg) 100%);border-radius:18px;overflow:hidden;position:relative}
+.hero .art{height:520px;position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(12,1fr);gap:10px;padding:70px 60px}
+.hero .art .col{background:var(--line);border-radius:6px;min-height:300px}
+.hero .art .col:nth-child(3n){opacity:.16}
+.hero .art .col:nth-child(3n+1),.hero .art .col:nth-child(3n+2){opacity:.07}
+.hero .art .eyebrow{position:absolute;top:70px;right:60px;width:7px;height:7px;background:var(--accent);border-radius:50%}
+.hero .art .scale{position:absolute;left:60px;bottom:70px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.body{padding:30px 34px 36px;display:flex;flex-direction:column;gap:14px}
+.num{font:700 13px var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:var(--mono);color:#c9c6bf}
+td,th{padding:7px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500}
+td.w{color:var(--accent);font-weight:600;white-space:nowrap}
+.mix{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:14px;color:#c9c6bf;line-height:1.6}
+.mix b{color:var(--white);font-weight:600}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.card{display:flex;flex-direction:column;min-height:300px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;position:relative;overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.card:hover{transform:translateY(-6px);border-color:#2c2c2c}
+.card .tag{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:22px;line-height:1.15;letter-spacing:-.04em;margin:10px 0 8px;font-weight:600}
+.card p{color:#c9c6bf;font-size:14.5px;line-height:1.6;margin:0}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:60px;overflow:hidden;white-space:nowrap;color:#a9a69f;font:500 12px var(--mono);display:flex;align-items:center;text-transform:uppercase;letter-spacing:.08em;margin:44px 0}
+.ticker b{color:var(--accent);font-weight:400;margin:0 22px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero .art{height:340px;grid-template-columns:repeat(6,1fr)}}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.grain{opacity:.03}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <p class="upper mono" style="margin:0 0 12px">Kuzyainvest · Прототип 4 · Система</p>
+    <h1>Не стиль — <span>правило.</span></h1>
+    <p class="lead">Те же токены, что на живом сайте: 12 колонок, шкала 44/31/21, accent-точка как eyebrow, reveal-карточка, зерно 5%. Это сам сайт, показанный как прототип.</p>
+  </header>
+
+  <div class="hero reveal">
+    <div class="art">
+      <div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div>
+      <div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div><div class="col"></div>
+      <div class="eyebrow" aria-hidden="true"></div>
+      <div class="scale">44 / 31 / 21 · mono label</div>
+    </div>
+    <div class="body">
+      <p class="num">04 · Система</p>
+      <table>
+        <tr><th>Ось</th><th>Вес</th><th>Как сделано</th></tr>
+        <tr><td>Движение</td><td class="w">0.30</td><td>reveal-карточки (подъём при скролле), не частицы — движение только как поведение сайта</td></tr>
+        <tr><td>Свет</td><td>0.10</td><td>нет луча; accent-точка 7px — единственный «свет»</td></tr>
+        <tr><td>Цвет</td><td>0.20</td><td>ровно сайтовые токены #0c0b09 / #2589FF / #b3b0a8</td></tr>
+        <tr><td>Масштаб</td><td>0.20</td><td>12 колонок — сетка, не монумент</td></tr>
+        <tr><td>Фактура</td><td>0.05</td><td>нет зерна-фильтра на карточке (grain — на body, 5%, как на сайте)</td></tr>
+        <tr><td>Деталь</td><td>0.10</td><td>строка токенов внизу — не декор, а спецификация</td></tr>
+      </table>
+      <div class="mix"><b>Как смешивать:</b> «система + любой голос» = голос даёт вес признака, система даёт токены/сетку/reveal/reduced-motion. Так «личная симпатия» не создаёт второй стиль — она настраивает вес внутри одного.</div>
+    </div>
+  </div>
+
+  <div class="ticker"><div>Бюджет <b>·</b> Накопления <b>·</b> Банки <b>·</b> Кредиты <b>·</b> Налоги <b>·</b> Инвестиции <b>·</b> Страхование <b>·</b> Безопасность</div></div>
+
+  <section style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px">
+    <article class="card reveal">
+      <p class="tag">Личные финансы</p>
+      <h3>Подушка: сколько держать и где хранить?</h3>
+      <p>Запас на 3–6 месяцев обязательных расходов. Как посчитать сумму и собрать её без рывков.</p>
+    </article>
+    <article class="card reveal">
+      <p class="tag">Кредиты</p>
+      <h3>Досрочное погашение: срок или платёж?</h3>
+      <p>Сравниваем две стратегии на одном примере: сколько процентов можно сэкономить.</p>
+    </article>
+    <article class="card reveal">
+      <p class="tag">Вклады</p>
+      <h3>Налог с процентов: как рассчитать и когда платить?</h3>
+      <p>Что облагается, как посчитать необлагаемый лимит и когда платить.</p>
+    </article>
+  </section>
+</div>
+<script>
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window&&items.length){const o=new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');o.unobserve(en.target)}}));items.forEach(i=>o.observe(i))}else items.forEach(i=>i.classList.add('visible'));
+</script>
+</body>
+</html>

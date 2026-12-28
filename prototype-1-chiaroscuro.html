@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прототип 1 · Кьяроскуро</title>
+<style>
+:root{
+  --bg:#0a0d13; --surface:#12141a; --surface-2:#161920; --paper:#e8e5de;
+  --muted:#9aa3b0; --muted-2:#7d8694; --line:#242424; --line-soft:#1b1b1b; --white:#f4f2ec;
+  --accent:#e8d6a8; --ease:cubic-bezier(.22,.61,.36,1);
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --mono:'DM Mono',ui-monospace,monospace; --sans:'Manrope',Arial,sans-serif;
+}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
+body{font-size:16px;line-height:1.6}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:50;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");mix-blend-mode:screen}
+.wrap{width:min(1200px,calc(100% - 64px));margin:auto;padding:44px 0 96px;position:relative;z-index:1}
+h1{font-size:clamp(40px,5.4vw,76px);line-height:.88;letter-spacing:-.08em;margin:0 0 14px;font-weight:600}
+h1 span{font-family:var(--serif);font-weight:400;font-style:italic}
+.lead{max-width:640px;color:#c3c0ba;font-size:16px;line-height:1.65;margin:0}
+.mono{font-family:var(--mono)} .upper{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin:44px 0;border:1px solid var(--line);background:linear-gradient(140deg,var(--surface) 0%,var(--bg) 100%);border-radius:18px;overflow:hidden;position:relative}
+.hero .art{height:520px;position:relative;overflow:hidden}
+.hero .art .beam{position:absolute;right:-160px;top:-120px;width:720px;height:560px;background:radial-gradient(560px 360px at 70% 40%,var(--accent),transparent 66%);opacity:.35;pointer-events:none}
+.hero .art .block{position:absolute;right:220px;top:150px;width:300px;height:230px;background:var(--surface-2);border:1px solid var(--line-soft);border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.hero .art .fig{position:absolute;left:120px;bottom:60px;width:60px;height:110px;background:var(--bg);border-radius:22px;opacity:.92}
+.body{padding:30px 34px 36px;display:flex;flex-direction:column;gap:14px}
+.num{font:700 13px var(--mono);letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:var(--mono);color:#c9c6bf}
+td,th{padding:7px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500}
+td.w{color:var(--accent);font-weight:600;white-space:nowrap}
+.mix{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;font-size:14px;color:#c9c6bf;line-height:1.6}
+.mix b{color:var(--white);font-weight:600}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.card{display:flex;flex-direction:column;min-height:300px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;position:relative;overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.card:hover{transform:translateY(-6px);border-color:#2c2c2c}
+.card .tag{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:22px;line-height:1.15;letter-spacing:-.04em;margin:10px 0 8px;font-weight:600}
+.card p{color:#c9c6bf;font-size:14.5px;line-height:1.6;margin:0}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:60px;overflow:hidden;white-space:nowrap;color:#a9a69f;font:500 12px var(--mono);display:flex;align-items:center;text-transform:uppercase;letter-spacing:.08em;margin:44px 0}
+.ticker b{color:var(--accent);font-weight:400;margin:0 22px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero .art{height:340px}}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.grain{opacity:.03}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <p class="upper mono" style="margin:0 0 12px">Kuzyainvest · Прототип 1 · Кьяроскуро</p>
+    <h1>Свет — <span>главный.</span></h1>
+    <p class="lead">Один тёплый боковой луч справа. Один тяжёлый блок в свете. Крошечная фигура слева — масштаб. Никакой радуги, никакого движения. Свет решает, что видно.</p>
+  </header>
+
+  <div class="hero reveal">
+    <div class="art"><div class="beam"></div><div class="block"></div><div class="fig"></div></div>
+    <div class="body">
+      <p class="num">01 · Кьяроскуро</p>
+      <table>
+        <tr><th>Ось</th><th>Вес</th><th>Как сделано</th></tr>
+        <tr><td>Свет</td><td class="w">0.90</td><td>radial-градиент 560×360 справа, opacity .35 + общий залив .04</td></tr>
+        <tr><td>Цвет</td><td>0.20</td><td>база #0a0d13, акцент #e8d6a8 — один тёплый, не синий</td></tr>
+        <tr><td>Масштаб</td><td>0.50</td><td>блок 300×230 + фигура 60×110 — монументальность размером, не драмой</td></tr>
+        <tr><td>Фактура</td><td>0.40</td><td>нет зерна-фильтра; «краска» — сам световой эллипс</td></tr>
+        <tr><td>Деталь</td><td>0.30</td><td>фигура — скрытая деталь, не шутка и не декор</td></tr>
+        <tr><td>Движение</td><td>0.10</td><td>нет частиц, нет анимации — статика (reduced-motion по умолчанию)</td></tr>
+      </table>
+      <div class="mix"><b>Как смешивать:</b> «свет 0.9 + фактура 0.7» = свет 0.55, фактура 0.675, цвет 0.25, масштаб 0.4, деталь 0.35, движение 0.075. Не «третий стиль» — «свет+фактура в одном весе».</div>
+    </div>
+  </div>
+
+  <div class="ticker"><div>Бюджет <b>·</b> Накопления <b>·</b> Банки <b>·</b> Кредиты <b>·</b> Налоги <b>·</b> Инвестиции <b>·</b> Страхование <b>·</b> Безопасность</div></div>
+
+  <section style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px">
+    <article class="card reveal">
+      <p class="tag">Личные финансы</p>
+      <h3>Подушка: сколько держать и где хранить?</h3>
+      <p>Запас на 3–6 месяцев обязательных расходов. Как посчитать сумму и собрать её без рывков.</p>
+    </article>
+    <article class="card reveal">
+      <p class="tag">Кредиты</p>
+      <h3>Досрочное погашение: срок или платёж?</h3>
+      <p>Сравниваем две стратегии на одном примере: сколько процентов можно сэкономить.</p>
+    </article>
+    <article class="card reveal">
+      <p class="tag">Вклады</p>
+      <h3>Налог с процентов: как рассчитать и когда платить?</h3>
+      <p>Что облагается, как посчитать необлагаемый лимит и когда платить.</p>
+    </article>
+  </section>
+</div>
+<script>
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window&&items.length){const o=new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');o.unobserve(en.target)}}));items.forEach(i=>o.observe(i))}else items.forEach(i=>i.classList.add('visible'));
+</script>
+</body>
+</html>
