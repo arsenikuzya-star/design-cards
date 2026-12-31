@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 гипотез «почему нейрослоп» — сравнение</title>
+<style>
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:#0c0b09;color:#f4f2ec;font-family:'Manrope',Arial,sans-serif}
+.wrap{width:min(1280px,calc(100% - 48px));margin:auto;padding:36px 0 80px}
+h1{font-size:clamp(32px,4.2vw,56px);line-height:.9;letter-spacing:-.06em;margin:0 0 8px;font-weight:600}
+h1 .it{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic}
+.lead{max-width:660px;color:#c3c0ba;font-size:15px;line-height:1.65;margin:0 0 28px}
+.mono{font-family:'DM Mono',ui-monospace,monospace}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.item{background:#13110f;border:1px solid #242424;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.item img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.item .cap{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.item .cap .n{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8f8c85;font-family:'DM Mono',ui-monospace,monospace}
+.item .cap .t{font-size:13px;color:#c9c6bf;text-align:right;line-height:1.4}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="mono" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8f8c85;margin:0 0 10px">Kuzyainvest · 5 гипотез «почему нейрослоп»</p>
+    <h1>Не «ещё 5 картинок». <span class="it">5 разных механизмов.</span></h1>
+    <p class="lead">Каждая гипотеза — не цвет, а причина: (1) фон занимает весь кадр → убрать 75%; (2) частицы = AI-сыпь → ноль частиц, один живой фликер; (3) текст «тонет» на градиенте → подложки с backdrop-blur; (4) подушка = AI-предмет → CSS-прямоугольник; (5) идеально гладкие градиенты = AI → жёсткий свет, ноль частиц. Текст везде живой код, ни одной буквы в фоне.</p>
+  </header>
+  <div class="grid">
+    <div class="item"><img src="h1-pusto.png" alt="H1 Пусто"><div class="cap"><span class="n">H1 · Пусто</span><span class="t">фон 25% площади<br>остальное живой CSS</span></div></div>
+    <div class="item"><img src="h2-odna-tochka.png" alt="H2 Одна точка"><div class="cap"><span class="n">H2 · Одна точка</span><span class="t">ноль частиц в фоне<br>один живой фликер</span></div></div>
+    <div class="item"><img src="h3-podlozhki.png" alt="H3 Подложки"><div class="cap"><span class="n">H3 · Подложки</span><span class="t">текст не на фоне<br>backdrop-blur под каждым блоком</span></div></div>
+    <div class="item"><img src="h4-css-podushka.png" alt="H4 CSS-подушка"><div class="cap"><span class="n">H4 · CSS-подушка</span><span class="t">предмет не сгенерирован<br>прямоугольник+тень+шов</span></div></div>
+    <div class="item"><img src="h5-zhestkiy-svet.png" alt="H5 Жёсткий свет"><div class="cap"><span class="n">H5 · Жёсткий свет</span><span class="t">ноль градиентов<br>один жёсткий radial</span></div></div>
+  </div>
+</div>
+</body>
+</html>

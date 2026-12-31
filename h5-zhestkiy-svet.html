@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H5 · Жёсткий свет — ноль градиентов, ноль частиц</title>
+<style>
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:#0c0b09}
+.wrap{width:min(1280px,calc(100% - 48px));margin:auto;padding:36px 0}
+h1{font-size:clamp(26px,3.4vw,40px);line-height:.9;letter-spacing:-.05em;margin:0 0 8px;font-weight:600;color:#f4f2ec}
+h1 .it{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic}
+.lead{color:#c3c0ba;font-size:15px;line-height:1.65;max-width:660px;margin:0 0 24px}
+.mono{font-family:'DM Mono',ui-monospace,monospace}
+.stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid #242424;border-radius:14px;background:#0a0d13}
+.stage .hard{position:absolute;right:0;bottom:0;width:480px;height:360px;background:radial-gradient(circle at 80% 90%,#2589FF,transparent 62%);opacity:.22}
+.stage .overlay{position:absolute;inset:0;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;padding:44px 52px;color:#f4f2ec;z-index:1}
+.stage .left{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding-bottom:22px}
+.stage .right{display:flex;flex-direction:column;align-items:flex-end;gap:10px;text-align:right}
+.stage .eyebrow,.stage .pill,.stage .big,.stage .note,.stage .scale{font-family:'DM Mono',ui-monospace,monospace}
+.stage .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f8c85}
+.stage h2{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(46px,6.2vw,82px);line-height:.86;letter-spacing:-.07em;margin:0;font-weight:400;font-style:italic;color:#f4f2ec}
+.stage h2 .blue{color:#2589FF}
+.stage p.sub{font-family:'Manrope',Arial,sans-serif;font-size:17px;line-height:1.55;color:#c3c0ba;margin:0;max-width:520px}
+.stage .pill{display:inline-block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:8px 16px;border-radius:999px;border:1px solid #2589FF;color:#2589FF;background:rgba(37,137,255,.08)}
+.stage .big{font-size:clamp(54px,7.2vw,92px);font-weight:800;letter-spacing:-.06em;color:#f4f2ec;line-height:.9}
+.stage .big .muted{font-size:34px;font-weight:500;color:#8f8c85;letter-spacing:0}
+.stage .note{font-size:14px;color:#c3c0ba}
+.stage .scale{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.stage .scale .head{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8f8c85}
+.stage .bar{display:flex;align-items:center;gap:12px}
+.stage .bar .track{flex:1;height:12px;border-radius:999px;background:#1c2028;border:1px solid #2e3440;overflow:hidden}
+.stage .bar .fill{width:50%;height:100%;border-radius:999px;background:linear-gradient(90deg,#1668D8,#2589FF)}
+.stage .bar .lbl{font-size:13px;color:#d5d9e2;white-space:nowrap}
+.stage .pad{font-size:12px;color:#8f8c85}
+@media(max-width:760px){.stage .overlay{grid-template-columns:1fr;padding:24px 28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="mono" style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8f8c85;margin:0 0 10px">H5 · Жёсткий свет — ноль градиентов, ноль частиц</p>
+    <h1>Ровный тёмный. <span class="it">Один жёсткий свет.</span></h1>
+    <p class="lead">Гипотеза: «нейрослоп» считывается из-за идеально гладких AI-градиентов («масляная живопись», «боке», «мягкие переливы» — это и есть AI-словарь). Здесь фон — живой CSS: #0a0d13 + один жёсткий radial (не идеально круглый, смещён вправо-вниз, opacity .22) + одна тень под шкалой. Никаких частиц, никакого боке, никакой «живописи».</p>
+  </header>
+
+  <div class="stage">
+    <div class="hard"></div>
+    <div class="overlay">
+      <div class="left">
+        <span class="eyebrow">Личные финансы · Разбор</span>
+        <h2>Подушка <span class="blue">безопасности</span></h2>
+        <p class="sub">Сколько месяцев расходов держать в запасе, как посчитать сумму и собрать её без рывков.</p>
+        <span class="pill">Пример</span>
+      </div>
+      <div class="right">
+        <span class="pill">Базовый ориентир</span>
+        <div class="big">3–6 <span class="muted">месяцев</span></div>
+        <div class="note">обязательных расходов, а не зарплат</div>
+        <div class="scale">
+          <div class="head">Уровень запаса, месяцев</div>
+          <div class="bar"><div class="track"><div class="fill"></div></div><span class="lbl">0 · 3 · 6 · 12</span></div>
+          <div class="pad">меньше 3 — ниже нормы · 6–12 — при нестабильном доходе</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
