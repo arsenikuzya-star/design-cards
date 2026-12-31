@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cover-emergency-fund",
+    "file": "D:\\opencode\\projects\\financial-literacy-site\\Kuzyainvest_Docs\\image-concepts\\design-cards\\gigachat\\cover-emergency-fund.jpg",
+    "skipped": true
+  },
+  {
+    "id": "fig-emergency-fund",
+    "file": "D:\\opencode\\projects\\financial-literacy-site\\Kuzyainvest_Docs\\image-concepts\\design-cards\\gigachat\\fig-emergency-fund.jpg",
+    "skipped": true
+  },
+  {
+    "id": "og-emergency-fund",
+    "error": "generate failed: download HTTP 404: b'{\"status\":404,\"message\":\"File not found\"}\\n'"
+  }
+]
